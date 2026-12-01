@@ -2,7 +2,7 @@
 
 A static dashboard for comparing GPU rental prices, training performance, memory capacity, and estimated cost per completed job. It works in a modern browser without a backend, account, build tool, or third-party JavaScript dependencies.
 
-**[Open the dashboard](index.html)** | [Methodology](docs/methodology.md) | [Free-credit research](docs/credits.md)
+**[Open the dashboard](https://jgera.github.io/cloud-gpu-benchmark/)** | [Methodology](docs/methodology.md) | [Free-credit research](docs/credits.md)
 
 ![Dashboard screenshot](assets/dashboard-preview.png)
 
